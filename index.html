@@ -3,51 +3,125 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Дзынь! Открытки каждый день</title>
-<meta name="description" content="Открытки с именем на все праздники: 135 дизайнов, живые открытки, наклейки. Отправка в WhatsApp, Telegram, Одноклассники и MAX.">
-<link rel="icon" href="icon.png">
-<style>
-  :root { --brand: #e2385f; --dark: #3b2340; }
-  * { box-sizing: border-box; }
-  body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--dark); background: #fff7f2; }
-  header { background: linear-gradient(135deg, #ff4f7b, #ff9f43); color: #fff; text-align: center; padding: 48px 20px 56px; }
-  header img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 8px 24px rgba(0,0,0,.2); }
-  h1 { font-size: 34px; margin: 18px 0 6px; }
-  header p { font-size: 19px; margin: 0 auto 26px; max-width: 520px; opacity: .95; }
-  .btn { display: inline-block; background: #fff; color: #b8234a; font-weight: 700; font-size: 18px; padding: 14px 28px; border-radius: 30px; text-decoration: none; }
-  main { max-width: 900px; margin: 0 auto; padding: 32px 20px; }
-  .shots { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin: -10px 0 30px; }
-  .shots img { width: 250px; max-width: 30%; border-radius: 16px; box-shadow: 0 6px 20px rgba(60,0,20,.15); }
-  ul { font-size: 18px; line-height: 1.7; padding-left: 22px; }
-  footer { text-align: center; color: #8a6a72; font-size: 15px; padding: 24px 20px 40px; }
-  footer a { color: var(--brand); }
-</style>
+<title>Студия «Дзынь» — тёплые приложения для своих</title>
+<meta name="description" content="Небольшая студия, которая делает простые и тёплые Android-приложения для взрослых и их семей.">
+<meta name="theme-color" content="#161513">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <img src="icon.png" alt="Дзынь! Открытки">
-  <h1>Дзынь! Открытки каждый день</h1>
-  <p>Впишите имя — и тёплая открытка готова. Отправьте её близким в WhatsApp, Telegram, Одноклассники или MAX одним нажатием.</p>
-  <a class="btn" href="https://www.rustore.ru/catalog/app/ru.dzyn.otkrytki">Скачать в RuStore</a>
-</header>
-<main>
-  <div class="shots">
-    <img src="s1.jpg" alt="Открытки с именем">
-    <img src="s2.jpg" alt="Живые открытки">
-    <img src="s3.jpg" alt="135 дизайнов">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="seal" viewBox="0 0 120 120">
+      <circle cx="60" cy="60" r="56" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <circle cx="60" cy="60" r="38" fill="none" stroke="currentColor" stroke-width="1.2"/>
+      <path id="seal-arc" d="M60 60 m-47 0 a47 47 0 1 1 94 0 a47 47 0 1 1 -94 0" fill="none"/>
+      <text font-size="10.5" letter-spacing="3" fill="currentColor" font-family="Golos Text, sans-serif" font-weight="500">
+        <textPath href="#seal-arc">СТУДИЯ ДЗЫНЬ · ПРИЛОЖЕНИЯ ДЛЯ СВОИХ ·</textPath>
+      </text>
+      <circle cx="60" cy="60" r="5" fill="currentColor"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="nav">
+  <div class="wrap nav-row">
+    <a class="brand" href="./">
+      <svg class="brand-mark" aria-hidden="true"><use href="#seal"/></svg>
+      <span>Дзынь</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#apps">Приложения</a>
+      <a href="#contact">Контакты</a>
+    </nav>
   </div>
-  <ul>
-    <li>135 дизайнов на все праздники и поводы</li>
-    <li>Живые открытки: падает снег, мерцают огоньки</li>
-    <li>Наклейки и значение имени в поздравлении</li>
-    <li>«Доброе утро» на каждый день недели, обращение на «ты» и на «Вы»</li>
-    <li>Календарь праздников, напоминания о днях рождения близких</li>
-    <li>Виджет на рабочий стол с праздником и интересным фактом дня</li>
-    <li>Без регистрации, крупный шрифт и простые кнопки</li>
-  </ul>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow">Студия мобильных приложений</p>
+        <h1>Простые приложения для&nbsp;тех, кого мы&nbsp;любим</h1>
+        <p class="lead">Делаем тёплые и понятные приложения для Android: крупный шрифт, без регистрации, работают без интернета</p>
+        <div class="actions">
+          <a class="btn" href="#apps">Наши приложения</a>
+          <a class="link" href="#contact">Написать нам</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <svg class="seal-big"><use href="#seal"/></svg>
+        <div class="stamp stamp-back">
+          <div class="stamp-face stamp-quiet">
+            <span class="stamp-glyph">«»</span>
+            <span class="stamp-name">Народная мудрость</span>
+            <span class="stamp-value">скоро</span>
+          </div>
+        </div>
+        <div class="stamp stamp-front">
+          <div class="stamp-face">
+            <img src="icon.png" width="96" height="96" alt="">
+            <span class="stamp-name">Дзынь! Открытки</span>
+            <span class="stamp-value">RuStore · 2026</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="apps">
+    <div class="wrap">
+      <h2>Приложения</h2>
+      <ul class="app-list">
+        <li>
+          <img class="app-icon" src="icon.png" width="56" height="56" alt="">
+          <div class="app-text">
+            <h3>Дзынь! Открытки каждый день</h3>
+            <p>Открытки с именем на все праздники: 135 дизайнов, живые открытки, напоминания о днях рождения</p>
+          </div>
+          <a class="app-action" href="https://www.rustore.ru/catalog/app/ru.dzyn.otkrytki">RuStore</a>
+        </li>
+        <li>
+          <span class="app-icon app-icon-empty">«»</span>
+          <div class="app-text">
+            <h3>Народная мудрость</h3>
+            <p>Каждый день новая пословица: соберите её и узнайте, откуда она взялась</p>
+          </div>
+          <span class="app-status">Скоро</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>Как мы делаем</h2>
+      <div class="principles">
+        <div><span class="num">01</span><h3>Крупно и понятно</h3><p>Большой шрифт и простые кнопки, чтобы разобраться за минуту без инструкции</p></div>
+        <div><span class="num">02</span><h3>Без регистрации</h3><p>Данные остаются на телефоне. Не просим ни почту, ни номер</p></div>
+        <div><span class="num">03</span><h3>Работает без интернета</h3><p>Всё главное доступно офлайн, даже в дороге или на даче</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap contact">
+      <h2>Контакты</h2>
+      <p class="contact-note">Вопросы о приложениях, идеи и предложения о сотрудничестве</p>
+      <a class="mail" href="mailto:ruslan.shvedofff@mail.ru">ruslan.shvedofff@mail.ru</a>
+    </div>
+  </section>
 </main>
-<footer>
-  <a href="privacy.html">Политика конфиденциальности</a>
+
+<footer class="footer">
+  <div class="wrap footer-row">
+    <span>© 2026 Студия «Дзынь»</span>
+    <a href="privacy.html">Политика конфиденциальности</a>
+  </div>
 </footer>
+
 </body>
 </html>
